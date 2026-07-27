@@ -1,7 +1,7 @@
 # The paper list on partial label learning
 Partial label learning (PLL) is also known as superset label learning, ambiguous label learning or soft label learning. In this page, we only include officially published articles (indexed by dblp), excluding arXiv preprints. Articles are categorized primarily based on their technical details and experimental setups. If your article is missing or misclassified, please contact us for correction. 
 
-**Category**: Standard PLL; Deep PLL; Instance-Dependent PLL; Imbalanced/Long-tailed PLL; Semi-Supervised PLL; Metric Learning; Dimensionality Reduction; Feature Selection; Feature Augmentation; Label-Specific Features; Multi-view PLL; Active PLL; Online PLL; Few-Shot PLL; Multi-task/Transfer/Federated PLL; General/Unreliable PLL; Multi-instance PLL; Multi-Dimensional PLL; Application 
+**Category**: Standard PLL; Deep PLL; Instance-Dependent PLL; Imbalanced/Long-tailed PLL; Semi-Supervised PLL; Metric Learning; Dimensionality Reduction; Feature Selection; Feature Augmentation; Label-Specific Features; Multi-view PLL; Active PLL; Online PLL; Few-Shot PLL; Ordinal PLL; Multi-task/Transfer/Federated PLL; General/Unreliable PLL; Multi-instance PLL; Multi-Dimensional PLL; Application 
 
 **Note**: We intentionally filtered out all studies about [partial multi-label learning](https://github.com/jiabinbin-ai/articles-on-PML/), which can be regarded as a multi-label extension of PLL.
 
@@ -170,16 +170,44 @@ Partial label learning (PLL) is also known as superset label learning, ambiguous
 163. \[*Application*\] Xiaoyu Tian, Fulin Luo, Chuan Fu, Tan Guo, Bo Du, Jocelyn Chanussot: MAGS: Max-Gap Loss-Guided Siamese-Reconstruction Network for Hyperspectral Image Partial Label Learning. IEEE Trans. Geosci. Remote. Sens. 63: 1-13 (2025)
 164. \[*Deep PLL*\] Jinfu Fan, Linqing Huang, Chaoyu Gong, Yang You, Min Gan, Zhongjie Wang: KMT-PLL: K-Means Cross-Attention Transformer for Partial Label Learning. IEEE Trans. Neural Networks Learn. Syst. 36(2): 2789-2800 (2025)
 165. \[*Feature Selection*\] Wenbin Qian, Junqi Li, Xinxin Cai, Jintao Huang, Weiping Ding: Granular ball-based partial label feature selection via fuzzy correlation and redundancy. Inf. Sci. 709: 122047 (2025)
-166. \[*Feature Selection*\] Junqi Li, Wenbin Qian, Wenji Yang, Suxuan Liu, Jintao Huang: Fuzzy neighborhood-based partial label feature selection via label iterative disambiguation. Int. J. Approx. Reason. 179: 109358 (2025)
-167. \[*Imbalanced/Long-tailed PLL*\] Zhenbing Liu, Zhaoyuan Zhang, Haoxiang Lu, Wenhao Wang: Addressing bayes imbalance in partial label learning via range adaptive graph guided disambiguation. Neurocomputing 627: 129606 (2025)
-168. \[*Deep PLL*\] Guangtai Wang, Jintao Huang, Yiqiang Lai, Chi-Man Vong: Dealing with partial labels by knowledge distillation. Pattern Recognit. 158: 110965 (2025)
-169. Xiaotong Yu, Shiding Sun, Yingjie Tian: Sample selection for noisy partial label learning with interactive contrastive learning. Pattern Recognit. 166: 111681 (2025)
-170. \[*Deep PLL*\] Beibei Li, Yiyuan Zheng, Beihong Jin, Tao Xiang, Haobo Wang, Lei Feng: AsyCo: an asymmetric dual-task co-training model for partial-label learning. Sci. China Inf. Sci. 68(5) (2025)
-171. \[*Deep PLL*\] \[*Meta Strategy*\] Xiuwen Gong, Nitin Bisht, Guandong Xu: Conformal Prediction for Partial Label Learning. AAAI 2025: 16862-16870
-172. \[*Multi-view PLL*\]Qiuru Hai, Yongjian Deng, Yuena Lin, Zheng Li, Zhen Yang, Gengyu Lyu: CFDM: Contrastive Fusion and Disambiguation for Multi-View Partial-Label Learning. AAAI 2025: 17005-17013
-173. \[*Imbalanced/Long-tailed PLL*\] Jintao Huang, Yiu-ming Cheung, Chi-Man Vong, Wenbin Qian: GBRIP: Granular Ball Representation for Imbalanced Partial Label Learning. AAAI 2025: 17431-17439
-174. \[*Instance-Dependent PLL*\] Yizhi Wang, Weijia Zhang, Min-Ling Zhang: Partial Label Causal Representation Learning for Instance-Dependent Supervision and Domain Generalization. AAAI 2025: 21366-21374
-175. \[*Multi-instance PLL*\] Yin-Fang Yang, Wei Tang, Min-Ling Zhang: Fast Multi-Instance Partial-Label Learning. AAAI 2025: 22038-22046
-176. \[*General/Unreliable PLL*\] Xiaorui Peng, Yuheng Jia, Fuchao Yang, Ran Wang, Min-Ling Zhang: Noise Separation guided Candidate Label Reconstruction for Noisy Partial Label Learning. ICLR 2025
-177. \[*Deep PLL*\] \[*Empirical Study*\] Wei Wang, Dong-Dong Wu, Jindong Wang, Gang Niu, Min-Ling Zhang, Masashi Sugiyama: Realistic Evaluation of Deep Partial-Label Learning Algorithms. ICLR 2025
-178. \[*Instance-Dependent PLL*\] Fuchao Yang, Jianhong Cheng, Hui Liu, Yongqiang Dong, Yuheng Jia, Junhui Hou: Mixed Blessing: Class-Wise Embedding guided Instance-Dependent Partial Label Learning. KDD (1) 2025: 1763-1772
+166. \[*Active PLL*\] Aohan Zhang, Kezhen Dong, Hongying Zhang: Contrastive active adaptive partial label learning under class distribution mismatch. Eng. Appl. Artif. Intell. 162: 112401 (2025)
+167. \[*Feature Selection*\] Junqi Li, Wenbin Qian, Wenji Yang, Suxuan Liu, Jintao Huang: Fuzzy neighborhood-based partial label feature selection via label iterative disambiguation. Int. J. Approx. Reason. 179: 109358 (2025)
+168. \[*Imbalanced/Long-tailed PLL*\] Zhenbing Liu, Zhaoyuan Zhang, Haoxiang Lu, Wenhao Wang: Addressing bayes imbalance in partial label learning via range adaptive graph guided disambiguation. Neurocomputing 627: 129606 (2025)
+169. \[*Deep PLL*\] Yu-Jie Jin, Ya-Sha Wang, Xu Chu: NPC: Negative Prototypical Contrasting for Label Disambiguation of Partial Label Learning. J. Comput. Sci. Technol. 40(5): 1386-1400 (2025)
+170. \[*Semi-Supervised PLL*\] Xin Niu, Jing Chai, Musaed A. Alhussein, Khursheed Aurangzeb: Structured insight: an innovative disambiguation paradigm for semi-supervised partial label learning. J. King Saud Univ. Comput. Inf. Sci. 37(6) (2025)
+171. \[*Deep PLL*\] Tobias Fuchs, Florian Kalinke: Robust partial-label learning by leveraging class activation values. Mach. Learn. 114(8): 193 (2025)
+172. \[*Deep PLL*\] Guangtai Wang, Jintao Huang, Yiqiang Lai, Chi-Man Vong: Dealing with partial labels by knowledge distillation. Pattern Recognit. 158: 110965 (2025)
+173. \[*General/Unreliable PLL*\] Xiaotong Yu, Shiding Sun, Yingjie Tian: Sample selection for noisy partial label learning with interactive contrastive learning. Pattern Recognit. 166: 111681 (2025)
+174. \[*Application*\] Guangyi Zhang, Ali Etemad: Partial Label Learning for Emotion Recognition From EEG. IEEE Trans. Affect. Comput. 16(3): 2381-2395 (2025)
+175. \[*Deep PLL*\] Tobias Fuchs, Florian Kalinke, Klemens Böhm: Partial-Label Learning with a Reject Option. Trans. Mach. Learn. Res. 2025 (2025)
+176. \[*Deep PLL*\] Beibei Li, Yiyuan Zheng, Beihong Jin, Tao Xiang, Haobo Wang, Lei Feng: AsyCo: an asymmetric dual-task co-training model for partial-label learning. Sci. China Inf. Sci. 68(5) (2025)
+177. \[*Deep PLL*\] \[*Meta Strategy*\] Xiuwen Gong, Nitin Bisht, Guandong Xu: Conformal Prediction for Partial Label Learning. AAAI 2025: 16862-16870
+178. \[*Multi-view PLL*\]Qiuru Hai, Yongjian Deng, Yuena Lin, Zheng Li, Zhen Yang, Gengyu Lyu: CFDM: Contrastive Fusion and Disambiguation for Multi-View Partial-Label Learning. AAAI 2025: 17005-17013
+179. \[*Imbalanced/Long-tailed PLL*\] Jintao Huang, Yiu-ming Cheung, Chi-Man Vong, Wenbin Qian: GBRIP: Granular Ball Representation for Imbalanced Partial Label Learning. AAAI 2025: 17431-17439
+180. \[*Instance-Dependent PLL*\] Yizhi Wang, Weijia Zhang, Min-Ling Zhang: Partial Label Causal Representation Learning for Instance-Dependent Supervision and Domain Generalization. AAAI 2025: 21366-21374
+181. \[*Multi-instance PLL*\] Yin-Fang Yang, Wei Tang, Min-Ling Zhang: Fast Multi-Instance Partial-Label Learning. AAAI 2025: 22038-22046
+182. \[*General/Unreliable PLL*\] Xiaorui Peng, Yuheng Jia, Fuchao Yang, Ran Wang, Min-Ling Zhang: Noise Separation guided Candidate Label Reconstruction for Noisy Partial Label Learning. ICLR 2025
+183. \[*Deep PLL*\] \[*Empirical Study*\] Wei Wang, Dong-Dong Wu, Jindong Wang, Gang Niu, Min-Ling Zhang, Masashi Sugiyama: Realistic Evaluation of Deep Partial-Label Learning Algorithms. ICLR 2025
+184. \[*Instance-Dependent PLL*\] Fuchao Yang, Jianhong Cheng, Hui Liu, Yongqiang Dong, Yuheng Jia, Junhui Hou: Mixed Blessing: Class-Wise Embedding guided Instance-Dependent Partial Label Learning. KDD (1) 2025: 1763-1772
+185. \[*Few-shot PLL*\] Jinfu Fan, Jiangnan Li, Linqing Huang, Min Gan, C. L. Philip Chen: Partial label zero-shot learning with semantic mining and instance-label alignment. Eng. Appl. Artif. Intell. 177: 114854 (2026)
+186. \[*Application*\] Shuai Zhang, Gengsheng Zhang, Zhiyou Cheng, Yubo Wang: Multi-center prototype and entropy-weighted partial label learning for bearing fault diagnosis. Eng. Appl. Artif. Intell. 179: 115150 (2026)
+187. \[*General/Unreliable PLL*\] Zheng Lian, Mingyu Xu, Lan Chen, Licai Sun, Bin Liu, Lei Feng, Jianhua Tao: IRNet: Iterative Refinement Network for Noisy Partial Label Learning. IEEE Trans. Pattern Anal. Mach. Intell. 48(2): 1932-1948 (2026)
+188. \[*Feature Selection*\] Jinghua Liu, Tianlang Li, Hong-Bo Zhang, Zhenzhen Sun, Jia Zhong, Jin Gou: Partial label feature selection with dynamic streaming labels. Pattern Recognit. 172: 112650 (2026)
+189. \[*Standard PLL*\] Jun-Ying Liu, Jian-Ping Sun, Ya-Hong Zhao, Bin-Bin Jia, Min-Ling Zhang: Partial label learning with semi-supervised clustering disambiguation. Pattern Recognit. 171: 112138 (2026)
+190. \[*Deep PLL*\] Guangtai Wang, Chi-Man Vong, Jintao Huang: Exploiting the potential supervision information of clean samples in partial label learning. Pattern Recognit. 174: 112921 (2026)
+191. \[*Semi-Supervised PLL*\] Xiang-Ru Yu, Deng-Bao Wang, Min-Ling Zhang: Semi-supervised partial label learning via label confidence recovery. Pattern Recognit. 178: 113387 (2026)
+192. \[*Deep PLL*\] Jian Feng, Linqing Huang, JiangNan Li, Kangrui Ren, Jinfu Fan, QingKai Bu, Min Gan, C. L. Philip Chen: Partial Label Learning via Mutual Information Representation Learning. IEEE Trans. Circuits Syst. Video Technol. 36(3): 3709-3723 (2026)
+193. \[*Online PLL*\] Jinghua Liu, Wei Wei, Hongbo Zhang, Jin Gou, Yaojin Lin: LSPEL: Label-Specific Feature-Based Partial Label Learning for Emerging New Labels. ACM Trans. Knowl. Discov. Data 20(4): 69:1-69:24 (2026)
+194. \[*Application*\] Yiyang Gu, Zihao Chen, Yifang Qin, Zhengyang Mao, Zhiping Xiao, Wei Ju, Chong Chen, Xian-Sheng Hua, Yifan Wang, Xiao Luo, Ming Zhang: DEER: Distribution Divergence-Based Graph Contrast for Partial Label Learning on Graphs. IEEE Trans. Multim. 28: 2031-2046 (2026)
+195. \[*Application*\] Keke Li, Wenpeng Luan, Bo Liu, Jianfeng Zhang, Yanru Ren: Appliance Identification With Ambiguously Labeled Data via Contrastive Partial Label Learning. IEEE Trans. Smart Grid 17(4): 3306-3316 (2026)
+196. \[*Semi-Supervised PLL*\] Wei-Xuan Bao, Yong Rui, Min-Ling Zhang: Collaborative Dual Representations for Semi-Supervised Partial Label Learning. AAAI 2026: 19684-19692
+197. \[*Standard PLL*\] Haowei Mei, Chao Zhang, Wentao Fan, Xiuyi Jia, Chunlin Chen, Huaxiong Li: Semantic-Aware Feature Enhancement for Partial Label Learning. AAAI 2026: 24353-24361
+198. \[*Application*\] Chao Su, Yanan Li, Xu Wang, Yingke Chen, Huiming Zheng, Dezhong Peng, Yuan Sun: Ambiguity-Tolerant Cross-Modal Hashing with Partial Labels. AAAI 2026: 25636-25644
+199. \[*General/Unreliable PLL*\] Xijia Tang, Yuhua Qian, Chao Xu, Chenping Hou: Neighbor-aware Label Refinement: Enhancing Unreliable Instance-Dependent Partial Labels. AAAI 2026: 25849-25857
+200. \[*Application*\] Shanshan Ye, Kezhi Lu, Guangquan Zhang, Jie Lu: PARS: Partial-Label-Learning-inspired Recommender Systems. AAAI 2026: 27800-27808
+201. \[*Multi-instance PLL*\] Zhen Zhu, Kai Tang, Songhe Feng, Yixuan Tang, Haobo Wang, Gengyu Lyu, Cheng Peng, Yining Sun: Dual Graph Disambiguation for Multi-Instance Partial-Label Learning. AAAI 2026: 29223-29231
+202. \[*Semi-Supervised PLL*\] Zhonghe Wei, Xiaodan Li, Ao Kang, Hongsheng Yin, Jihang Yin, Yan Yan: Structure-Aware Adaptive Pseudo-Labeling for Semi-supervised Partial Label Learning. ICIC (5) 2026: 113-123
+203. \[*Application*\] Qiaochu Zhao, Wei Wei, David Horowitz, Richard Bakst, Yading Yuan: Foundation Model-Guided Iteratively Prompting and Pseudo-Labeling for Partially Labeled Medical Image Segmentation. ISBI 2026: 1-5
+204. \[*Feature Selection*\] Tingjin Luo, Mengyuan Tong, Qingyang Shu, Yueying Liu, Hao Zhou, Zhen Wang: CLASS: Deep Partial Label Feature Selection with Cluster-Guided Disambiguation and Structured Sparsity. KDD (1) 2026: 1007-1018
+205. \[*Application*\] Huilin Chen, Jie Lu, Kezhi Lu, Zhen Fang, Guangquan Zhang: Partial Label Learning-Inspired Denoising Implicit Feedback for Recommendation. SIGIR 2026: 3647-3651
+206. \[*Ordinal PLL*\] Arno Waes, Bram Claes, Toon Goedemé: Deep Ordinal Partial-Label Learning for Cost-Effective Small Diamond Quality Grading. VISAPP (1) 2026: 244-254
